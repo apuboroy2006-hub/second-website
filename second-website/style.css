@@ -1,0 +1,24 @@
+p{
+    color: rgb(247, 246, 250);
+    background-color: rgb(28, 17, 234);
+    font-size: 20px;
+    font-family: 'Times New Roman', Times, serif;
+}
+body{
+    background-color: blueviolet;
+    border-radius: 10%;
+ background-image: url("a.gif");
+ opacity: 0.1px;
+}
+h1{
+text-align: center;
+text-decoration: dotted;
+color: chartreuse;
+}
+:hover h1{
+    font-size: 50px;
+    background-color: gold;
+    width: 500px;
+    height: 300px;
+    text-align: center;
+}
